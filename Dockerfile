@@ -20,7 +20,7 @@ RUN php scripts/aggregate_gpx.php
 RUN /hugo --minify --enableGitInfo
 
 # stage 2
-FROM nginx:1.15-alpine
+FROM nginx:1.31.9-alpine
 
 WORKDIR /usr/share/nginx/html/
 

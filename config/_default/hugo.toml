@@ -1,6 +1,5 @@
 baseURL = "https://www.dantleech.com/"
 languageCode = "en-gb"
-
 title = "Dans Blog"
 theme = "dantleech"
 
