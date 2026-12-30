@@ -119,14 +119,14 @@ Film highlights:
   Dusk](https://en.wikipedia.org/wiki/From_Dusk_till_Dawn) but in the context
   of segregation in 1930s Missispi and with musical numbers thrown in. The
   film is good but the music is superb.
-- [28 Years Later: The Bone Temple](https://en.wikipedia.org/wiki/28_Years_Later:_The_Bone_Temple): Ralph Fiennes as the feral doctor in a post-apocalyptic UK building a temple of bones and taming a big zombine whilst dealing with a gang modelling themselves after a disgraced former presenter of BBC's top-of-the-pops.
+- [28 Years Later: The Bone Temple](https://en.wikipedia.org/wiki/28_Years_Later:_The_Bone_Temple): Ralph Fiennes as the feral doctor in a post-apocalyptic UK building a temple of bones and taming a big zombie whilst dealing with a gang modelling themselves after a disgraced late former presenter of BBC's top-of-the-pops.
 - [The Bride!](https://en.wikipedia.org/wiki/The_Bride!): The second Frankenstein film I watched this year[^franken]. The first was good but this one was lots of fun.
 - [Predator Badlands](https://en.wikipedia.org/wiki/Predator:_Badlands) I did
-  not expect to enjoy a predator film, but I did.
+  not expect to enjoy a Predator film, but I did.
 
 And more somberly: 
 
-- [NAZA](https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary): The Guardian's interviews with Israeli operatives involved in the destruction of Gaza and the targetting of families. NAZA standing for the number of acceptable civilian casualties that are permitted for a single strike. The number was high. The film presents a clear case of genocide.
+- [NAZA](https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary): The Guardian's interviews with Israeli operatives involved in the destruction of Gaza and the targeting of families. NAZA being an acronym representing the number of acceptable civilian casualties that are permitted for a single strike. The number was high. The film presents a clear case of genocide.
 - [The World at War](https://en.wikipedia.org/wiki/The_World_at_War): I
   re-watched most of this comprehensive 1974 series on World War II that features
   contemporary interviews with those involved when the war was a stones throw
@@ -163,11 +163,11 @@ all but just want to boost put their names in it.
 **Weatherlord**[^weatherlord] is my current hobby project. It's effectively a proxy for the
 [open-meteo historical weather
 API](https://open-meteo.com/en/docs/historical-weather-api) and presents both
-present and historical data. As with all my personal projects it was born out
-of an irritation with readily available apps that don't let you easily look at
-past weather[^pastweather]. It's been _interesting_ both in learning about the
-weather and in learning more about architecting Rust programs - and offers
-ample scope[^scope] for further hobbying.
+present and historical data. As with all my personal projects it was **born out
+of an irritation**. In this case the lack of readily available apps that let you
+easily look at past weather[^pastweather]. It's been _interesting_ both in
+learning about the weather and in learning more about architecting ING Rust
+programs - and offers ample scope[^scope] for further hobbying.
 
 ![](bennevis.png)
 _Weatherlord_
