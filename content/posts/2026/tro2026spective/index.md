@@ -30,10 +30,10 @@ trying again.
 ![](portland.png)
 _Shuffling to the end_
 
-February saw me giving my "Value Objects" talk at PHPUK. Based on the feedback
+February saw me giving my "Value Objects" talk at [PHPUK](https://www.phpconference.co.uk/). Based on the feedback
 the talk went well and was enjoyed by at least some ("your talk was the
 best!"). The one day event also allowed me to reunite with a good part of
-the friends and aquaintances I've made over the past 20 years. The day after I
+the friends and acquaintances I've made over the past 20 years. The day after I
 did the Southwark Park Run and visited the Tower of London with Paul D.
 
 ![](phpuk.png)
@@ -55,7 +55,7 @@ The weather was perfect and the gravel bike allowed me to take plenty of
 off-road sections and I arrived at the conference after 2 weeks of cycling
 with a day to spare.
 
-The conference was another chance to meet up with aquaintances and continue to
+The conference was another chance to meet up with friends and continue to
 eat lots of good pizza and continue drinking beer. After it was over I cycled
 West back over the Alpes to Lyon - including an epic [127 mile ride](https://www.dantleech.com/blog/2026/05/19/grenoble/) over both
 the Col de Mont Genevre and the Col de Lauteret.
@@ -82,9 +82,11 @@ The reading list below is shamefuly concise:
 - [Shortest History of England](https://www.goodreads.com/en/book/show/45420401-the-shortest-history-of-england): I enjoy history but many of the books I read are
   very detailed and I forget everything. This book provides a solid overview
   of English history and can be read in a day (ahem, two weeks).
-- [Transcontinental](https://www.lostdot.cc/book): The transontinental is an anual unsupported race across
-  Europe where riders can cover 350k a day. This large-format book features
-  lots of inspiring essays and photos.
+- [Transcontinental](https://www.lostdot.cc/book): The transontinental is an
+  anual unsupported race across Europe where riders can cover 350k a day over
+  3,500-4,500 kilometers taking anywhere from 10 days to 4 weeks to check into
+  a number of checkpoints on the way. This large-format book features lots of
+  inspiring essays and photos.
 - [The Disposessed](https://en.wikipedia.org/wiki/The_Dispossessed): Ursula Le Guin's 1974 novel about two planets - one poor and
   "communist" and the other rich and capitalist and threaded together with the
   story of a scientist. Enjoyed would read more.
@@ -122,9 +124,9 @@ Film highlights:
 
 And more somberly: 
 
-- [NAZA](https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary): The Guardian's interviews with Isralei operatives involved in the destruction of Gaza and the targetting of families. NAZA standing for the number of acceptable civilian casualties that are permitted for a single strike. The number was high. The film presents a clear case of genocide.
+- [NAZA](https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary): The Guardian's interviews with Israeli operatives involved in the destruction of Gaza and the targetting of families. NAZA standing for the number of acceptable civilian casualties that are permitted for a single strike. The number was high. The film presents a clear case of genocide.
 - [The World at War](https://en.wikipedia.org/wiki/The_World_at_War): I
-  rewatched most of this comprehensive 1974 series on World War II that features
+  re-watched most of this comprehensive 1974 series on World War II that features
   contemporary interviews with those involved when the war was a stones throw
   from living memory.
 
