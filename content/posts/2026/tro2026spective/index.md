@@ -109,7 +109,7 @@ episodes every night. I've very recently started writing down my own private
 reviews in [Obsidian](https://obsidian.md/) as I'm fully aware that I forget most of them. This years
 highlight though was
 [Pantheon](https://en.wikipedia.org/wiki/Pantheon_(TV_series)). The series is
-premised on "uploaded intelligence" and post-humanism. It was moving,
+premised on "uploaded intelligence" and ~post-humanism~ transhumanism. It was moving,
 thought-provoking and visually stunning. 
 
 Film highlights:
@@ -160,7 +160,7 @@ advent of LLMs has resulted in PRs from users that would not usually have made
 PRs and also lots of PRs from people that apparently don't use my software at
 all but just want to boost put their names in it.
 
-**Weatherlord**[^weatherlord] is my current hobby project. It's effectively a proxy for the
+**Weatherlord**[^weatherlord] is my current hobby project. It's effectively a proxy/front-end for the
 [open-meteo historical weather
 API](https://open-meteo.com/en/docs/historical-weather-api) and presents both
 present and historical data. As with all my personal projects it was **born out
