@@ -8,6 +8,7 @@ summary: |
     view about the Zeitgeist and my role in it.
 toc: true
 bundle_image: ./view.png
+fediverse: 117875739173923034
 ---
 
 This year has been a blur. It began with my annual haircut (now due again) and
