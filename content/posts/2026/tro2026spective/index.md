@@ -33,7 +33,8 @@ _Shuffling to the end_
 
 February saw me giving my "Value Objects" talk at [PHPUK](https://www.phpconference.co.uk/). Based on the feedback
 the talk went well and was enjoyed by at least some ("your talk was the
-best!"). The one day event also allowed me to reunite with a good part of
+best!") even though I forgot to drink water and nearly choked-to-death half
+way through. The one day event also allowed me to reunite with a good part of
 the friends and acquaintances I've made over the past 20 years. The day after I
 did the Southwark Park Run and visited the Tower of London with Paul D.
 
