@@ -315,7 +315,7 @@ We could imagine making this executable (somehow):
 ]);
 ``````
 
-If we were to do so
+If we were to do so then we could execute it:
 
 ```bash
 $ doc-executor execute docs/creating_an_event_listener
@@ -334,7 +334,7 @@ ERROR!
 Assertion failed: output does not contain "MyListener"
 ```
 
-**Better** but hmm. Ah! you need to _register_ the listener, we forgot that!
+**Better** but hmm. Ah! you need to _register_ the listener, we **forgot** that!
 
 ``````php
 <?php new Article('creating_an_event_listener', depends: 'getting_started', [
@@ -387,6 +387,8 @@ By putting documentation first we not only ensure that it works but we are
 forced to implement the pre-requisites to using the library and to consider
 the user experience. **If it's hard to document then maybe it shouldn't be**.
 
+Developers will use documentation if they can trust it[^trust].
+
 ## Use Cases and Disclaimer
 
 I've found this testing approach most beneficial for developer-oriented
@@ -411,4 +413,7 @@ copies of Docbot in the wild are cursed and should be avoided.
 [^code]: the concept was also hard - I spent many many hours wondering the streets of Lyon at an
     incredibly slow pace before finding an inspiring solution.
 [^techniques]: most Rust libraries have concise and accurate documentation even if it's often not the most approachable. This is because it's trivial and benefial to add testsable usage examples [_as comments in the code_](https://doc.rust-lang.org/rustdoc/write-documentation/documentation-tests.html).
+[^trust]: after using this approach the team started using the documentation
+    because it genuinely helped them.
+
 
