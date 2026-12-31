@@ -41,7 +41,7 @@ again. Why should we need to validate documentation manually?
 Behavior Driven Development (Gherkin specifically) offered a reverse
 solution. The _tests_ would be a form of documentation.
 
-Before starting on a new feature you'd write a scenario in English as follows:
+Before starting on a new feature you'd write a scenario in a human(ish) language as follows:
 
 ```gherkin
 Scenario: Show the weather on a specified date
