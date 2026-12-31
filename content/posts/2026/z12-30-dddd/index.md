@@ -34,7 +34,7 @@ And of course with every new version that documentation would be exposed and
 would need to be revalidated manually.
 
 This experience stuck with me and is one that has been repeated over and over
-again. Why don't we automate documentation could be executed?
+again. Why should we need to validate documentation manually?
 
 ## BDD
 
