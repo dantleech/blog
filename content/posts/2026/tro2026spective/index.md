@@ -117,7 +117,7 @@ Film highlights:
 - [Sinners](https://en.wikipedia.org/wiki/Sinners_(2025_film)): The film is
   essentially a version of [From Dawn to
   Dusk](https://en.wikipedia.org/wiki/From_Dusk_till_Dawn) but in the context
-  of segregation in 1930s Missispi and with musical numbers thrown in. The
+  of segregation in 1930s Mississippi and with musical numbers thrown in. The
   film is good but the music is superb.
 - [28 Years Later: The Bone Temple](https://en.wikipedia.org/wiki/28_Years_Later:_The_Bone_Temple): Ralph Fiennes as the feral doctor in a post-apocalyptic UK building a temple of bones and taming a big zombie whilst dealing with a gang modelling themselves after a disgraced late former presenter of BBC's top-of-the-pops.
 - [The Bride!](https://en.wikipedia.org/wiki/The_Bride!): The second Frankenstein film I watched this year[^franken]. The first was good but this one was lots of fun.
