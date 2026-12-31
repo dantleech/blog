@@ -407,7 +407,8 @@ copies of Docbot in the wild are cursed and should be avoided.
     documentation and not just a link to github (which many stakeholders won't
     even have access to in a private organisation).
 [^markup]: in practice you probably will.
-[^docbot]: docbot is a proof-of-concept
+[^docbot]: docbot is a proof-of-concept. The README is itself an example of
+    DDDD.
 [^afterthought]: this is more frequently the case with private projects.
     open-source packages tend to be somewhat less shitty in this respect.
 [^code]: the concept was also hard - I spent many many hours wondering the streets of Lyon at an
