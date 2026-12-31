@@ -295,7 +295,7 @@ you did, but we're being generous.
 We could imagine making this executable (somehow):
 
 ``````php
-<?php new Article('creating_an_event_listener', depends: 'getting_started', [
+<?php return new Article('creating_an_event_listener', depends: 'getting_started', [
     'Create the listener:',
     new CreateFile('src/Listener/MyListener.php', <<<'PHP'
         <?php
