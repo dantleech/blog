@@ -2,7 +2,14 @@
 title: Declarative Documentation Driven Development (or DDDD)
 categories: [testing,documentation]
 date: 2026-12-31
-draft: true
+draft: false
+slug: 026
+bundle_image: ./artwork.png
+summary: |
+    Declarative Documentation Driven Development is an unweidly acronym that I
+    made up for the purpose of this blog post exporing testable and reflective
+    documentation. Documentation that maintains itself and provides a process
+    by which you can write actually useful documentation.
 ---
 
 Many years ago now I was involved in the Symfony CMF project. It was my
