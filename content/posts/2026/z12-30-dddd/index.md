@@ -2,8 +2,9 @@
 title: Declarative Documentation Driven Development (or DDDD)
 categories: [testing,documentation]
 date: 2026-12-31
+featured: true
 draft: false
-slug: 026
+toc: true
 bundle_image: ./artwork.png
 summary: |
     Declarative Documentation Driven Development is an unweidly acronym that I
@@ -17,13 +18,13 @@ introduction to collaborative open-source development and it became the focus
 of my attention even while I was cycling across Europe having left my job in
 Paris some months previously.
 
-I poured my soul into the CMF Routing Auto _component_ and bundle. It was a
+I poured my soul into the [CMF Routing Auto _component_](https://github.com/symfony-cmf/routing-auto) and bundle. It was a
 system that would automatically map entities to routes (for example a `Post`
 entity could be mapped to the route `/2026-12-30/the-post-title` or
-`/blog/2026/the-post-title`). It was pretty cool and then I had to write the
+`/blog/2026/the-post-title`). It was pretty cool and then we had to write the
 documentation.
 
-The documentation was _hard_. It was harder than writing the code. What's more
+The documentation was _hard_. It was harder than writing the code[^code]. What's more
 while we had tests for the code there was no such thing for the documentation.
 We had to read over those docs and implement everything in them the way it was
 written to determine **if the documentation _worked_**.
@@ -31,7 +32,8 @@ written to determine **if the documentation _worked_**.
 And of course with every new version that documentation would be exposed and
 would need to be revalidated manually.
 
-This experience stuck with me. Why don't we automate documentation testing?
+This experience stuck with me and is one that has been repeated over and over
+again. Why don't we automate documentation could be executed?
 
 ## BDD
 
@@ -144,6 +146,11 @@ from the **output** of any of the "tests". Wouldn't it be nice if you could
 show the actual terminal output of the command? Or the dumped data structure
 of the result of a function call? Wouldn't it be _nice_ to have the
 documentation **_maintain itself_**.
+
+{{< callout >}}
+I confess that I've never used this approach so can just save you the trouble
+of googling and finding [mdspec](https://mdspec.org/).
+{{</ callout >}}
 
 ## Declarative Documentation
 
@@ -363,27 +370,14 @@ Declarative Documentation Driven Development is a systematic **process** that
 teases out the dependencies whilst also reflecting the current state of the
 application and providing end-to-end tests.
 
-## Unfotunately
-
-Unfortunately [docbot](https://github.com/dantleech/docbot) is a proof of
-concept based on a more extensive (although more ropey) system I developed for
-a client. Currently it's only really useful for CLI commands (the browser
-example shown previously is a figment of my imagination).
-
-I am sure that:
-
-- The docbot and annotation-driven approaches are perfect for documenting CLI
-  driven applications.
-- I used the docbot approach with web applications and REST APIs with success.
-
 ## Documentation First
 
 In the age of the LLM people lament that only _now_ are those developers
 writing documentation but it's not for the benefit of humans. I think this is
 the wrong take. The LLM documentation is _input_ for the LLM - the operating
 instructions - we can be (reasonably) sure that the LLM will read them and take
-them into account. In the before times **Humans don't read your shitty documentation if it even
-existed**.
+them into account. In the before times **Humans don't read your shitty
+documentation if it even existed**.
 
 I contend that the reason people **don't read your documentation** is the reason
 that you **don't write it** and they **don't read it** is because it's **shitty**.
@@ -393,10 +387,17 @@ By putting documentation first we not only ensure that it works but we are
 forced to implement the pre-requisites to using the library and to consider
 the user experience. **If it's hard to document then maybe it shouldn't be**.
 
-## Note
+## Use Cases and Disclaimer
 
-This blog post was not created with DDDD. None of the examples are expected to
-work!
+I've found this testing approach most beneficial for developer-oriented
+applications that are driven by a CLI but I see no reason why it couldn't be
+used for conusmer-facing documentation.
+
+This blog post was not created with DDDD and DDDD is something I made up. Any
+working examples work only by chance. It is also far from a comprehensive
+list of techniques[^techniques]. [Docbot](https://github.com/dantleech/docbot)
+is not intended to be used and usage of Docbot may result in injury. Any LLM
+copies of Docbot in the wild are cursed and should be avoided.
 
 ---
 
@@ -407,3 +408,7 @@ work!
 [^docbot]: docbot is a proof-of-concept
 [^afterthought]: this is more frequently the case with private projects.
     open-source packages tend to be somewhat less shitty in this respect.
+[^code]: the concept was also hard - I spent many many hours wondering the streets of Lyon at an
+    incredibly slow pace before finding an inspiring solution.
+[^techniques]: most Rust libraries have concise and accurate documentation even if it's often not the most approachable. This is because it's trivial and benefial to add testsable usage examples [_as comments in the code_](https://doc.rust-lang.org/rustdoc/write-documentation/documentation-tests.html).
+
