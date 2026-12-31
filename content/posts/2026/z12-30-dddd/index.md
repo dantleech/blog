@@ -38,7 +38,7 @@ again. Why don't we automate documentation could be executed?
 
 ## BDD
 
-Behavior Driven Development (Gherkin specificallly) offered a reverse
+Behavior Driven Development (Gherkin specifically) offered a reverse
 solution. The _tests_ would be a form of documentation.
 
 Before starting on a new feature you'd write a scenario in English as follows:
@@ -253,13 +253,13 @@ automation and the end-user**. The automation is doing _exactly what the end
 user would do_.
 
 {{< callout >}}
-One of the most anonying things about documentation is how quickly it becomes
+One of the most annoying things about documentation is how quickly it becomes
 outdated - especially when developing rapidly. By capturing the artifacts of
 the "test runs" we automatically ensure that the documentation reflects the
 current state of the application.
 {{</ callout >}}
 
-## Disovering Hidden Dependencies
+## Discovering Hidden Dependencies
 
 Code examples reluctantly written by developers often lack vital pre-requisites.
 For example:
@@ -394,7 +394,7 @@ Developers will use documentation if they can trust it[^trust].
 
 I've found this testing approach most beneficial for developer-oriented
 applications that are driven by a CLI but I see no reason why it couldn't be
-used for conusmer-facing documentation.
+used for consumer-facing documentation.
 
 This blog post was not created with DDDD and DDDD is something I made up. Any
 working examples work only by chance. It is also far from a comprehensive
@@ -404,18 +404,16 @@ copies of Docbot in the wild are cursed and should be avoided.
 
 ---
 
-[^published]: viewable in a _convienient_ form as part of the project's
+[^published]: viewable in a _convenient_ form as part of the project's
     documentation and not just a link to github (which many stakeholders won't
     even have access to in a private organisation).
 [^markup]: in practice you probably will.
-[^docbot]: docbot is a proof-of-concept. The README is itself an example of
+[^docbot]: Docbot is a proof-of-concept. The README is itself an example of
     DDDD.
 [^afterthought]: this is more frequently the case with private projects.
     open-source packages tend to be somewhat less shitty in this respect.
 [^code]: the concept was also hard - I spent many many hours wondering the streets of Lyon at an
     incredibly slow pace before finding an inspiring solution.
-[^techniques]: most Rust libraries have concise and accurate documentation even if it's often not the most approachable. This is because it's trivial and benefial to add testsable usage examples [_as comments in the code_](https://doc.rust-lang.org/rustdoc/write-documentation/documentation-tests.html).
+[^techniques]: most Rust libraries have concise and accurate documentation even if it's often not the most approachable. This is because it's trivial and beneficial to add testable usage examples [_as comments in the code_](https://doc.rust-lang.org/rustdoc/write-documentation/documentation-tests.html).
 [^trust]: after using this approach the team started using the documentation
     because it genuinely helped them.
-
-
