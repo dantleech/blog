@@ -68,7 +68,7 @@ code:
 - ...fiddle with that shit until it works
 - _Run the tests (**pass**)_.
 
-The wonderful thing about this approach is that it gives you a clear
+The wonderful thing about this is that it gives you a clear
 definition of when you're "done" and the feedback loop always tells you _what
 to do next_ by way of **error messages**.
 
@@ -101,7 +101,7 @@ JUnit-like runner (e.g. PHPUnit).
 
 ## Documentation Instrumentation
 
-Another approach is to write your documentation _as documentation_ to be read
+Another way is to write your documentation _as documentation_ to be read
 by humans **but** make it testable.
 
 ``````markdown
@@ -137,19 +137,19 @@ arbitrary information to the "test runner" - in this case the test _name_ and
 a script to include before running the example.
 {{</ callout >}}
 
-What I like about this approach is that by approaching it from the
+What I like about this is that by approaching it from the
 end-user documentation side you are forced **to consider the application from the users
 point of view** rather than writing abstract specifications that you don't
 expect anybody to read.
 
-One problem I have with this approach is that it provides no way to benefit
-from the **output** of any of the "tests". Wouldn't it be nice if you could
-show the actual terminal output of the command? Or the dumped data structure
-of the result of a function call? Wouldn't it be _nice_ to have the
-documentation **_maintain itself_**.
+Contrarily a problem I have is that it provides no way to benefit from the
+**output** of any of the "tests". Wouldn't it be nice if you could show the
+actual terminal output of the command? Or the dumped data structure of the
+result of a function call? Wouldn't it be _nice_ to have the documentation
+**_maintain itself_**.
 
 {{< callout >}}
-I confess that I've never used this approach so can just save you the trouble
+I confess that I've never used this strategy so can but just save you the trouble
 of googling and finding [mdspec](https://mdspec.org/).
 {{</ callout >}}
 
@@ -373,10 +373,10 @@ application and providing end-to-end tests.
 
 ## Documentation First
 
-In the age of the LLM people lament that only _now_ are those developers
+In the age of the plagerism machine people lament that only _now_ are those developers
 writing documentation but it's not for the benefit of humans. I think this is
 the wrong take. The LLM documentation is _input_ for the LLM - the operating
-instructions - we can be (reasonably) sure that the LLM will read them and take
+instructions - _you_ can be (reasonably) sure that the LLM will read them and take
 them into account. In the before times **Humans don't read your shitty
 documentation if it even existed**.
 
